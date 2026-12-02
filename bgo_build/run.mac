@@ -1,0 +1,8 @@
+# 511 keV gammas, Cherenkov + scintillation both ON
+/run/initialize
+/control/verbose 1
+/tracking/verbose 0
+/run/printProgress 100
+/gun/particle gamma
+/gun/energy 511 keV
+/run/beamOn 1

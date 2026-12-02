@@ -1,0 +1,8 @@
+# 511 keV gammas, Cherenkov OFF -> only scintillation light
+/run/initialize
+/tracking/verbose 0
+/run/printProgress 100
+/process/optical/processActivation Cerenkov false
+/gun/particle gamma
+/gun/energy 511 keV
+/run/beamOn 1

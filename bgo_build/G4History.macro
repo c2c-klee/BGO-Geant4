@@ -1,0 +1,61 @@
+/run/verbose 2
+/run/initialize
+/run/initialize
+/gps/pos/centre 0. 0. -1. cm
+/gps/pos/type Beam
+/gps/pos/sigma_x 1 mm
+/gps/pos/sigma_y 1 mm
+/gps/ang/type beam2d
+/gps/ang/rot1 1 0 0
+/gps/ang/rot2 0 -1 0
+/gps/ang/sigma_x 1 mrad
+/gps/ang/sigma_y 1 mrad
+/control/execute vis.mac
+/vis/scene/create
+/vis/open OGL
+/vis/sceneHandler/create OGL
+/vis/sceneHandler/attach
+/vis/viewer/create ! ! 600x600-0+0
+/vis/viewer/refresh
+/vis/scene/notifyHandlers
+/vis/viewer/set/autoRefresh false
+/vis/verbose errors
+/vis/drawVolume
+/vis/scene/create
+/vis/scene/add/volume world -1 -1 none m 0 0 0 0 0 0
+/vis/sceneHandler/attach
+/vis/viewer/flush
+/vis/viewer/refresh viewer-0
+/vis/viewer/update viewer-0
+/vis/viewer/reset
+/vis/viewer/refresh
+/vis/viewer/set/viewpointThetaPhi 135. 45. deg
+/vis/viewer/refresh
+/vis/viewer/zoom 2
+/vis/viewer/refresh
+/vis/viewer/set/style wireframe
+/vis/viewer/refresh
+/vis/viewer/set/lineSegmentsPerCircle 100
+/vis/viewer/refresh
+/vis/set/lineWidth 3
+/vis/scene/add/eventID
+/vis/scene/notifyHandlers
+/tracking/storeTrajectory 0
+/vis/scene/endOfEventAction accumulate
+/vis/scene/add/trajectories smooth rich
+/tracking/storeTrajectory 4
+/vis/scene/notifyHandlers
+/vis/modeling/trajectories/create/drawByCharge
+/vis/modeling/trajectories/drawByCharge-0/default/setDrawStepPts true
+/vis/scene/notifyHandlers scene-0
+/vis/scene/notifyHandlers scene-1
+/vis/modeling/trajectories/drawByCharge-0/default/setStepPtsSize 2
+/vis/scene/notifyHandlers scene-0
+/vis/scene/notifyHandlers scene-1
+/vis/scene/add/hits
+/vis/scene/notifyHandlers
+/geometry/navigator/reset
+/geometry/test/run
+/vis/viewer/set/autoRefresh true
+/vis/viewer/refresh
+/vis/verbose warnings

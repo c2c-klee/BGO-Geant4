@@ -1,0 +1,3 @@
+/mnt/hgfs/Geant4_Sims/bgo_build/CMakeFiles/BGO.dir
+/mnt/hgfs/Geant4_Sims/bgo_build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/Geant4_Sims/bgo_build/CMakeFiles/rebuild_cache.dir

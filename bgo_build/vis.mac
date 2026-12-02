@@ -1,0 +1,15 @@
+# vis.mac : interactive 3D view (used when you run BGO.exe with no argument)
+/run/initialize
+/vis/open OGL 600x600-0+0
+/vis/viewer/set/autoRefresh false
+/vis/drawVolume
+/vis/viewer/set/viewpointThetaPhi 60 30 deg
+/vis/viewer/set/style wireframe
+/vis/scene/add/axes 0 0 0 2 cm
+/vis/scene/add/trajectories smooth
+/vis/modeling/trajectories/create/drawByParticleID
+/vis/modeling/trajectories/drawByParticleID-0/set gamma yellow
+/vis/modeling/trajectories/drawByParticleID-0/set e- red
+/vis/modeling/trajectories/drawByParticleID-0/set opticalphoton green
+/vis/scene/endOfEventAction accumulate 5
+/vis/viewer/set/autoRefresh true

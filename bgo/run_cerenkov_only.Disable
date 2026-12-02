@@ -1,0 +1,8 @@
+# 1 MeV electrons, scintillation OFF -> only Cherenkov light
+/run/initialize
+/tracking/verbose 0
+/run/printProgress 100
+/process/optical/processActivation Scintillation false
+/gun/particle e-
+/gun/energy 1 MeV
+/run/beamOn 1
